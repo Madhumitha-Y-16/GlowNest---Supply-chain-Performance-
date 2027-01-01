@@ -17,27 +17,8 @@ I built an Excel tracker using a Supply Chain Analysis dataset from Kaggle. It c
 
 ### Dashboard
 
-The dashboard includes:
+<img width="1313" height="706" alt="image" src="https://github.com/user-attachments/assets/65bc3041-2c0d-469c-b899-8754916ffeee" />
 
-**KPI Cards**
-- Total Products
-- Products Needing Reorder
-- Best-Sellers
-- Overstocked Products
-- Average Lead Days
-
-**Charts**
-- Stock Health
-- Products to Order by Supplier
-- Supplier Lead Time Comparison
-- Routes Running Short
-- Product Types Running Short
-- Supplier Performance Score
-
-**Interactive Filters**
-- Supplier
-- Route
-- Product Type
 
 ## Key Analysis
 
